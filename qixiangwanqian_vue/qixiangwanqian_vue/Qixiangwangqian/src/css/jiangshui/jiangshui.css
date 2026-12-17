@@ -1,0 +1,237 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+#jiangshui-content{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	/* display: inline-flex; */
+/* 	position: fixed;
+	display: flex; */
+}
+.page{
+	width: 100%;
+	height: 100%;
+	/* margin-top: -4px; */
+	position: relative;
+	 /* clear: both; */
+}
+.backimg {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+}
+/* 标题页位置 */
+#page1-box1{
+	width: 50%;
+	height: 2.8%;
+	/* background-color: red; */
+	position: absolute;
+}
+#page1-box2{
+	width: 15.8%;
+	height: 40%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	bottom: 2%;
+	z-index: 99;
+	padding: 1%;
+}
+#page1-box3{
+	width: 14.9%;
+	height: 60%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	bottom: 0%;
+	left: 33.9%;
+}
+#page1-box3{
+	width: 14.9%;
+	height: 60%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	top: 0%;
+	left: 50.9%;
+}
+#page1-box3 img{
+	width: 100%;
+	height: 50%;
+}
+#page1-box4{
+	width: 14.9%;
+	height: 60%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	top: 0%;
+	left: 67.9%;
+	padding: 1%;
+}
+#page1-box5{
+	width: 14.9%;
+	height: 60%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	top: 0%;
+	right: 0;
+	padding: 1%;
+}
+#page1-box6{
+	width: 14.9%;
+	height: 69.5%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	bottom: 0%;
+	left: 33.9%;
+}
+
+#page1-box7{
+	width: 50%;
+	height: 9.5%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	top: 2.8%;
+	left: 0%;
+	text-align: center;
+	font-size: 45px;
+	padding-top: 1%;
+	color: white;
+	font-family: '宋体';
+}
+#page1-box8{
+	width: 50%;
+	height: 16.8%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	top: 13.0%;
+	left: 0%;
+	text-align: center;
+	font-size: 75px;
+	padding-top: 1%;
+	color: rgb(81, 115, 114);
+	font-family: '宋体';
+}
+#page1-box9{
+	width: 34.2%;
+	height: 70%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	bottom: 0%;
+	padding-top: 0.5%;
+	left: 15.9%;
+	background-color: #aaafa5	;
+}
+#page1-box10{
+	width: 15.8%;
+	height: 29.5%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	top: 30.5%;
+	left: 0%;
+}
+#page1-box11{
+	width: 49.1%;
+	height: 40%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	bottom: 0;
+	right: 0%;
+}
+/* 第二个界面 */
+#page2-box1{
+	width: 27.5%;
+	height: 28%;
+	position: absolute;
+	top: 0%;
+	background-color: #6a7568;
+	border: 5px solid #363636;
+}
+#page2-box2{
+	width: 49.3%;
+	height: 72%;
+	position: absolute;
+	bottom: 0%;
+	left: 0%;
+	padding-top: 0.6%;
+	background-color: #747474;
+}
+#page2-box3{
+	width: 17.9%;
+	height: 72%;
+	position: absolute;
+	bottom: 0%;
+	left: 32.0%;
+}
+#page2-box4{
+	width: 17.9%;
+	height: 73.9%;
+	position: absolute;
+	top: 0%;
+	right: 0%;
+}
+#page2-box4{
+	width: 17.9%;
+	height: 73.9%;
+	position: absolute;
+	top: 0%;
+	right: 0%;
+}
+#page2-box5{
+	width: 45%;
+	height: 73.9%;
+	position: absolute;
+	top: 0%;
+	right: 0%;
+	padding-top: 0.4%;
+}
+#page2-box6{
+	width: 50%;
+	height: 24%;
+	position: absolute;
+	bottom:1%;
+	right: 0%;
+	padding: 0.5%;
+	/* background-color: rebeccapurple; */
+}
+#page2-box7{
+	width: 25%;
+	height: 24%;
+	position: absolute;
+	top: 1%;
+	right: 46%;
+	padding: 0.5%;
+	/* background-color: ; */
+}
+.page-text{
+	/* background-color: red; */
+	font-size: 20px;
+	line-height: 200%;
+	color: white;
+	font-family: '宋体';
+	text-align: center;
+	overflow: scroll;
+	padding: 1%;
+	
+}
+
+.page-chart{
+	/* background-color: green; */
+	font-size: 20px;
+	line-height: 200%;
+	color: black;
+	font-family: '宋体';
+	text-align: center;
+	overflow: scroll;
+	
+}
+#page2-box8{
+	width: 5%;
+	height: 47.3%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	left: 50%;
+	top: 26.7%;
+	font-size: 60px;
+	padding-top: 8%;
+}

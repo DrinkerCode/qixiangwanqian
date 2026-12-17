@@ -1,0 +1,165 @@
+
+#daoRu-Content{
+	width: 100%;
+	height: 100%;
+	background:linear-gradient(rgb(30, 72, 119)50%,rgb(69, 132, 180))
+	position: absolute;
+	top: 0%;
+	left: 0%;
+}
+#daoRu-Main{
+	width: 60%;
+	height: 80%;
+	position: absolute;
+	left: 20%;
+	bottom: 10%;
+	background-color: rgb(255,255,255,0.2);
+	backdrop-filter: blur(10px);
+	box-shadow: 20px;
+	box-shadow: 3px 2px 3px rgb(67, 59, 46);
+}
+#daoRu-Main form{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+}
+#folder-upload{
+	
+}
+#daoRu-Title{
+	width: 100%;
+	height: 7%;
+	/* background-color: rebeccapurple; */
+	text-align: center;
+	font-family: '宋体';
+	font-size: 30px;
+	font-weight: 1000;
+	padding-top: 1.1%;
+	position: relative;
+	border-bottom: 1px dashed rgb(72, 72, 72);
+}
+#File-selection-area{
+	width: 100%;
+	height: 33%;
+	position: relative;
+	border-bottom: 1px dashed rgb(72, 72, 72);
+	/* background-color: rebeccapurple; */
+}
+#File-preCheck{
+	width: 100%;
+	height:60%;
+	position: relative;
+	/* background-color: red; */
+}
+#area-left{
+	width: 50%;
+	height: 100%;
+	position: relative;
+	border-right: 1px dashed rgb(72, 72, 72);
+}
+#area-right{
+	width: 50%;
+	height: 100%;
+	position: relative;
+}
+#area-left-top{
+	width: 100%;
+	height: 10%;
+	position: absolute;
+	border-bottom: 1px dashed rgb(72, 72, 72);
+}
+#area-left-top input{
+	display: none;
+}
+#area-Top-title{
+	height: 100%;
+	position: relative;
+	top: -15%;
+	/* background-color: rebeccapurple; */
+	font-size: 20px;
+}
+#area-left-top img{
+	height: 90%;
+}
+#custom-file-label img:hover{
+	cursor: pointer;
+}
+#PopFileTitle{
+	height: 100%;
+	position: relative;
+	top: 0;
+	/* right: 5%; */
+	/* background-color: rebeccapurple; */
+	overflow: scroll;
+	font-size: 15px;
+	text-align: center;
+	top: -14%;
+}
+#area-left-Main{
+	width: 90%;
+	height: 70%;
+	position: absolute;
+	left: 5%;
+	bottom: 5%;
+	overflow: scroll;
+	border: 1px dashed rgb(72, 72, 72);
+
+}
+.left-Li{
+	width: 90%;
+	height: 10%;
+	position: relative;
+	left: 5%;
+	padding: 0.5%;
+	border-bottom: 1px dashed rgb(72, 72, 72);
+}
+.left-Li:hover{
+	background-color:rgba(234, 234, 234,0.4) ;
+}
+#CheckAll{
+	width: 18%;
+	height: 8%;
+	position: absolute;
+	/* background-color: rebeccapurple; */
+	top: 15%;
+	left: 5%;
+	padding-top: 1%;
+	font-size: 18px;
+}
+#CheckAll label{
+	margin-left: 1%;
+}
+#removeBox{
+	width: 15%;
+	height: 8%;
+	position: absolute;
+	/* background-color: rebeccapurple; */
+	top: 16%;
+	right: 3%;
+}
+/* 去除所有状态下的边框 */
+#removeBox input{
+	width: 60%;
+	background:none;
+	border: none;
+	cursor: pointer;
+	font-size: 15px;
+	border: 1px dashed rgb(39, 39, 39);
+}
+#FileSelectAll{
+	width: 50%;
+	height: 8%;
+	position: absolute;
+	padding-top: 0.5%;
+	/* background-color: rebeccapurple; */
+	top: 16%;
+	left: 26%;
+	font-size: 15px;
+}
+.CheckLiBox{
+	position: absolute;
+	left: 5%;
+}
+

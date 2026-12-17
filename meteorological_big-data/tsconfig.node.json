@@ -1,0 +1,13 @@
+{
+  "extends": "@tsconfig/node20/tsconfig.json",
+  "include": [
+    "vite.config.*",
+    "vitest.config.*",
+    "cypress.config.*",
+    "nightwatch.conf.*",
+    "playwright.config.*"
+  ],  "compilerOptions": {
+    // 其他编译选项...
+    "types": ["jquery"] // 将"jquery"添加到类型列表中
+  },
+}

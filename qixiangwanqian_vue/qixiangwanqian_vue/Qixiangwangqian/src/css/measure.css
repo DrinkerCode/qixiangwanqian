@@ -1,0 +1,242 @@
+li{
+	list-style: none;
+	list-style-type: none;
+	list-style-image: none;
+}
+.toggle{
+	position: absolute;
+	width: 70px;
+	height: 70px;
+	background-color: aliceblue;
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+	border-radius: 10px;
+	top: 3%;
+	right: 2%;
+	min-width: 70px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	overflow: hidden;
+	cursor: pointer;
+	transition: right 2s ease-in-out;
+}
+.toggle span{
+	position: absolute;
+	width: 40px;
+	height: 4px;
+	background-color: cadetblue;
+	border-radius: 4px;
+	transition: 0.5s;
+}
+.toggle span:nth-child(1){
+	transform: translateY(-15px);
+	width: 25px;
+	left: 15px;
+}
+.toggle.active span:nth-child(1){
+	width: 40px;
+	transform: translateY(0px) rotate(45deg);
+	transition-delay: 0.125s;
+}
+.toggle span:nth-child(2){
+	transform: translateY(15px);
+	width: 15px;
+	left: 15px;
+}
+.toggle.active span:nth-child(2){
+	width: 40px;
+	transform: translateY(0px) rotate(315deg);
+	transition-delay: 0.25s;
+}
+.toggle.active span:nth-child(3){
+	transform: translateX(60px);
+}
+
+#Daohang-Nav{
+	width: 18.2%;
+	height: 100%;
+	position: absolute;
+	right: -350px;
+	transition: right 2s ease-in-out;
+}
+.nav-li{
+	width: 12.3%;
+	height: 6.0%;
+	/* background-color: red; */
+	position: absolute;
+	z-index: 99;
+	opacity: 0.8;
+	border-radius: 25px;
+}
+.nav-li:hover{
+	background-color: white;
+	opacity: 0.5;
+}
+#nav-li1{
+	top: 36.5%;
+	right: 0.8%;
+}
+#nav-li2{
+	top: 44%;
+	right: 0.8%;
+}
+#nav-li3{
+	top: 51.5%;
+	right: 0.8%;
+}
+#nav-li5{
+	top: 58.9%;
+	right: 0.8%;
+}
+#nav-li6{
+	top: 66.5%;
+	right: 0.8%;
+}
+#nav-li4{
+	top: 74.1%;
+	right: 0.8%;
+}
+.measure{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background: #5c5559;
+	z-index: -1;
+}
+.p2-t{
+	position: absolute;
+	width: 600px;
+	height: 500px;
+	left: 380px;
+	top: 510px;
+	background: #4a4447;
+	border-radius: 10%;
+}
+.mensure-p2{
+	position: absolute;
+	width: 490px;
+	height: 420px;
+	left: 23%;
+	font-family: "宋体";
+	font-size: 20px;
+	top: 50%;
+	text-align: justify;
+	text-indent: 2em;
+	color: rgba(150, 150, 150);
+	overflow-y: scroll;
+	z-index: 1;
+	line-height: 200%;
+	
+}
+.p3-t{
+	position: absolute;
+	width: 600px;
+	height: 230px;
+	left: 1150px;
+	top:50px;
+	background: #4a4447;
+	border-radius: 8%;
+}
+.mensure-p3{
+	position: absolute;
+	width: 490px;
+	height: 160px;
+	left:63%;
+	font-family: "宋体";
+	font-size: 20px;
+	top: 8%;
+	text-align: justify;
+	text-indent: 2em;
+	color: rgba(150, 150, 150);
+	line-height: 200%;
+	z-index: 1;
+	overflow-y: scroll;
+}
+.mensure-content{
+	width: 100%;
+}
+.mensure-p4 img{
+	position: absolute;
+	width: 600px;
+	height: 400px;
+	top: 5%;
+	left: 20%;
+}
+.mensure-p5 img{
+	position: absolute;
+	width: 600px;
+	height: 400px;
+	top: 55%;
+	left: 60%;
+}
+
+.mensure-right{
+	width: 100%;
+}
+.p4-t{
+	position: absolute;
+	width: 600px;
+	height: 230px;
+	left: 1150px;
+	top:320px;
+	background: #4a4447;
+	border-radius: 8%;
+}
+.mensure-p6{
+	position: absolute;
+	width: 490px;
+	height: 160px;
+	left: 63%;
+	font-family: "宋体";
+	font-size: 20px;
+	top: 32%;
+	text-align: justify;
+	text-indent: 2em;
+	color: rgba(150, 150, 150);
+	line-height: 200%;
+	z-index: 1;
+	overflow-y: scroll;
+}
+.chahua{
+	
+}
+.mensure-title{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	writing-mode: vertical-lr;
+	color: azure;
+	
+}
+.title-cn{
+	width: 20%;
+	height: 40%;
+	position: absolute;
+	font-family: "宋体";
+	letter-spacing: 72px;
+	top: 38%;
+	left: 1.5%;
+	font-size: 70px;
+}
+.cn-t{
+	position: absolute;
+	width: 130px;
+	height: 100%;
+	border: 1px solid black;
+	background: #4a4447;
+}
+.title-en{
+	position: absolute;
+	letter-spacing: 20px;
+	top: 30%;
+	left: 180px;
+	font-size: 60px;
+}
+.en-t{
+	position: absolute;
+	width: 130px;
+	height: 100%;
+	left: 145px;
+	border: 1px solid black;
+	background: #4a4447;
+}

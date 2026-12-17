@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>气象万千</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script src="https://webapi.amap.com/maps?v=1.4.15&key=7f76aeb172d596903df23167c8eb4bcf"></script>
+    <script>
+      import * as $ from 'jquery';
+      $(document).ready(function () {
+
+      window._AMapSecurityConfig = {
+      securityJsCode: '6d15acccefda9f818714a4319e12480d',
+      }
+
+          $.get('/get_message', function (data) {
+              console.log(data.message);
+          }).fail(function (jqXHR, textStatus, errorThrown) {
+              console.error(textStatus + ': ' + errorThrown);
+          });
+      });
+    </script>
+  </body>
+</html>

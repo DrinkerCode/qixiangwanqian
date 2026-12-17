@@ -1,0 +1,84 @@
+spring:
+  #数据源
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    username: qixiang
+    password: REDACTED
+    url: jdbc:mysql://8.130.86.172:3306/qixiang?useSSL=false&allowPublicKeyRetrieval=true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+      location: /tmp
+  devtools:
+    restart:
+      enabled: false
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      password:
+      REDACTED 3000ms
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    cache-enabled: true
+    map-underscore-to-camel-case: false
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: cn.meteorological_bigdata.entity
+pagehelper:
+  helper-dialect: mysql
+  reasonable: true
+server:
+  tomcat:
+    basedir: target/tem
+  port: 8099
+#滑块验证码
+captcha:
+  #二次验证
+  secondary:
+    enabled: true
+  prefix: captcha
+  #缓存默认时间
+  expire:
+    default: 2000
+  init-default-resource: false
+  cache:
+    #缓存控制
+    enabled: true
+    #提前缓存一些生成好的验证数据
+    cacheSize: 20
+
+
+aj:
+  captcha:
+    #缓存类型
+    cache-type: redis
+    #验证码类型
+    type: blockpuzzle
+    #右下角显示
+    water-mark: QIXIANG.1.0
+    #验证码允许误差偏移量
+    slip-offset: 5
+    #aes加密坐标
+    aes-status: true
+    #滑动干扰项
+    interference-options: 2
+    req-get-lock-limit: 5
+    # 验证失败后，锁定时间间隔,s
+    req-get-lock-seconds: 60
+    # get接口一分钟内请求数限制
+    req-get-minute-limit: 30
+    # check接口一分钟内请求数限制
+    req-check-minute-limit: 60
+    # verify接口一分钟内请求数限制
+    req-verify-minute-limit: 60
+    jigsaw: classpath:images/jigsaw
+    pic-click: classpath:images/pic-click
+
+#定制化模板路径
+config:
+  folder-path: cn/meteorological_bigdata/utils/template
+
+Access-Control-Allow-Origin: http://localhost:9999

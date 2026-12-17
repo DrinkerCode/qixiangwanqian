@@ -1,0 +1,259 @@
+
+#qiwen-content{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	/* display: inline-flex; */
+/* 	position: fixed;
+	display: flex; */ 
+}
+.page{
+	width: 100%;
+	height: 100%;
+	/* margin-top: -4px; */
+	position: relative;
+	 /* clear: both; */
+	 overflow: hidden;
+}
+.backimg {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+}
+
+.box{
+	position: absolute;
+	/* background-color: red; */
+}
+
+#taiyang_img{
+	height: 20%;
+	position: absolute;
+	right: 1%;
+	top: -1%;
+}
+
+#taiyang_img img{
+	width: 100%;
+	height: 100%;
+}
+
+#qiwen-title-en{
+	position: absolute;
+	font-size: 60px;
+	right: 3.5%;
+	top:38%;
+	width: 1%;
+	writing-mode:vertical-lr;
+	font-family: '宋体';
+}
+
+#qiwen-title-cn{
+	position: absolute;
+	font-size: 4vw;
+	width:2%;
+	height: 20%;
+	right: 3%;
+	top: 15%;
+	font-family: '宋体';
+
+}
+
+.qiwen-text{
+	font-size: 1vw;
+	line-height:200%;
+	font-family: '宋体';
+	/* font-weight: 800; */
+}
+
+#qiwen-box{
+	width: 29.5%;
+	height: 42%;
+	position: absolute;
+	left: 20.1%;
+	top: 1%;
+}
+
+#qiween-box1{
+	width: 15.1%;
+	height: 30%;
+	top: 1%;
+	left: 4.2%;
+	overflow: scroll;
+	padding-left: 1%;
+	padding-right: 1%;
+	padding-top: 1%;
+	text-align: justify;
+	font-family: '宋体';
+	line-height: 200%;
+	text-indent: 2em;
+	background-color: rgb(214,198,194);
+}
+
+#qiween-box2{
+	width: 15.1%;
+	height: 33.2%;
+	top: 35.6%;
+	left: 4.2%;
+}
+
+#qiween-box3{
+	width: 19.3%;
+	height: 30%;
+	bottom: 0;
+	padding-left: 1%;
+}
+
+#qiween-box4{
+	width: 19.4%;
+	height: 25.5%;
+	top: 47.6%;
+	left: 20.1%;
+	padding-top: 0%;
+}
+
+#qiween-box5{
+	width: 19.4%;
+	height: 25.6%;
+	bottom: 0;
+	left: 20.1%;
+}
+
+#qiween-box6{
+	width:8.8%;
+	height: 36%;
+	bottom: 0; 
+	left: 40.1%;
+	overflow: scroll;
+	padding-left: 1%;
+	padding-right: 1%;
+	padding-top: 1%;
+	line-height: 200%;
+	text-indent: 2em;
+	font-family: '宋体';
+}
+
+
+#qiween-box7{
+	width: 36.4%;
+	height: 100%;
+	left: 52.3%;
+	padding-top: 5%;
+	padding-left: 3%;
+	padding-right: 3%;
+}
+
+
+#box7-text1{
+	line-height: 2.5;
+	text-align: justify;
+	text-indent: 2em;
+}
+
+#box7-text2{
+	width: 54%;
+	height: 40%;
+	line-height: 2.5;
+	text-align: justify;
+}
+
+#box7-text3{
+	line-height: 2.5;
+	text-align: justify;
+	margin-top: 23%;
+}
+
+#qiween-box8{
+	width: 21.5%;
+	height: 52%;
+	right: 6.1%;
+	top: 18.6%;
+	background-color: rgb(202, 184, 184);
+}
+
+.qiwen-img{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+}
+
+#qiween-box9{
+	width: 7.4%;
+	height: 22.3%;
+	bottom: 6.5%;
+	right:6.1%;
+	background-color: rgb(202, 184, 184);
+
+}
+
+.xingxing_img{
+	top: 10%;
+	right: -12%;
+	height: 80%;
+	position: absolute;
+}
+
+#qiwen-box10{
+	width: 18.8%;
+	height: 29.7%;
+	top: 2.5%;
+	left: 1.1%;
+}
+
+#qiwen-box11{
+	width: 18.8%;
+	height: 29.7%;
+	top: 2.5%;
+	left:20.9%;
+}
+
+#qiwen-box12{
+	width: 18.8%;
+	height: 29.7%;
+	top: 2.5%;
+	left:40.7%;
+}
+
+#qiwen-box13{
+	width: 18.8%;
+	height: 38.6%;
+	top: 2.5%;
+	left:60.5%;
+}
+
+#qiwen-box14{
+	width: 18.8%;
+	height: 29.7%;
+	bottom: 29.2%;
+	right:20.7%;
+}
+
+#qiwen-box15{
+	width: 18.8%;
+	height: 29.2%;
+	bottom: 0;
+	right: 20.7%;
+}
+
+#qiwen-box16{
+	width: 59.5%;
+	height: 66%;
+	bottom: 0;
+	overflow: hidden;
+}
+
+#qiween-box17{
+	width: 19.5%;
+	height: 100%;
+	position: absolute;
+	padding-left: 1%;
+	padding-right: 1%;
+	right: 1%;
+	top: 3%;
+	text-align: center;
+	font-family: '宋体';
+	font-size: 1vw;
+	text-indent: 2em;
+	line-height: 200%;
+	overflow: scroll;
+}
